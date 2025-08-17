@@ -1,0 +1,7 @@
+1,1234,200000.50,Electricity Company,null,null,null,null
+2,1234,200000.91,Water Company,null,null,null,null
+3,1234,200000.25,Gas Company,null,null,null,null
+4,1234,200000.00,Internet and Cable Company,null,null,null,null
+5,2312,150000.00,Muhammad Ali,23/12/2004,03343057936,23568-4791246-7,NED University Staff Colony
+6,3423,150000.00,Muhammad Saad,01/09/2003,03362544863,42201-8115705-7,Al Haram 2
+7,4563,150000.34,Zohair Sarosh,09/07/2004,03466755877,42391-5334545-8,Bahria
